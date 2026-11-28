@@ -1,10 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <title>Projects | Kushal YN Gowda</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Generative AI, RAG, and IoT projects built by Kushal YN Gowda. Featuring deployed AI Chatbots, career platforms, and hardware-integrated smart systems.">
+    <meta name="description"
+        content="Generative AI, LangGraph, RAG, and IoT projects built by Kushal YN Gowda. Featuring ResearchIQ, BMSIT College AI Chatbot, career platforms, and hardware-integrated smart systems.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 
     <!-- Ambient background / motion system (visual only) -->
@@ -13,301 +20,479 @@
 
 <body>
 
-<!-- 🔥 BACKGROUND -->
-<div class="bg"></div>
+    <!-- 🔥 BACKGROUND -->
+    <div class="bg"></div>
 
-<section class="projects">
+    <section class="projects">
 
-    <h1>My Projects</h1>
+        <h1>My Projects</h1>
 
-    <p class="subtitle">
-        I identify real problems, then build working systems around them — from deployed Generative AI applications powered by LangChain, Gemini, RAG, and vector search, to an IoT livestock monitor that became a published patent in Patent Journal No. 32/2026.
-    </p>
+        <p class="subtitle">
+            I identify real problems, then build working systems around them — from Generative AI and multi-stage
+            agentic platforms powered by LangChain, LangGraph, Gemini, RAG, and vector search, to an IoT livestock
+            monitor that became a published patent in Patent Journal No. 32/2026.
+        </p>
 
-    <h4 class="section-title">Featured Projects</h4>
+        <h4 class="section-title">Featured Projects</h4>
 
-    <!-- PROJECT 1 — MAIN FEATURED PROJECT: BMSIT College AI Chatbot -->
-    <div class="project-card featured-primary" id="bmsit-chatbot">
-        <div class="project-badge-container">
-            <span class="project-badge featured-primary-badge">★ Primary Featured Project</span>
-            <span class="project-badge">Generative AI</span>
-            <span class="project-badge">RAG</span>
-            <span class="project-badge">LangChain</span>
-            <span class="project-badge">Gemini</span>
+        <!-- PROJECT 1 — MAIN FEATURED PROJECT: BMSIT College AI Chatbot -->
+        <div class="project-card featured-primary" id="bmsit-chatbot">
+            <div class="project-badge-container">
+                <span class="project-badge featured-primary-badge">★ Primary Featured Project</span>
+                <span class="project-badge">Generative AI</span>
+                <span class="project-badge">LangChain</span>
+                <span class="project-badge">RAG</span>
+                <span class="project-badge">Flask</span>
+                <span class="project-badge">Gemini</span>
+            </div>
+
+            <div class="project-card-header">
+                <h2 class="project-title">BMSIT College AI Chatbot</h2>
+                <p class="project-tagline">Flask + LangChain + RAG + Gemini + Supabase/FAISS</p>
+            </div>
+
+            <div class="short-card-desc">
+                Production institutional knowledge assistant for BMSIT&amp;M built with Flask, LangChain, Google Gemini
+                API, FAISS, and Supabase (PostgreSQL + pgvector) with automated delta web crawling.
+            </div>
+
+            <p>
+                <strong>Description:</strong> Built, deployed, and actively maintain a production AI-powered institutional knowledge
+                assistant for BMS Institute of Technology &amp; Management (BMSIT&amp;M) using <strong>Flask</strong>
+                (with Gunicorn for production), <strong>LangChain</strong> (<code>RecursiveCharacterTextSplitter</code>
+                for token-based chunking and <code>langchain_core</code> chat history/query reformulation),
+                <strong>Google Gemini API</strong>, <strong>FAISS</strong>, and <strong>Supabase (PostgreSQL +
+                    pgvector)</strong>. Beyond development, we handle ongoing production maintenance—including Render
+                cloud hosting and monthly API key billing—alongside automated daily crawling, delta ingestion, and atomic
+                index swaps to keep institutional answers grounded and citation-backed.
+            </p>
+
+            <p><strong>Key Features:</strong></p>
+            <ul>
+                <li>Built with <strong>Flask</strong> (and Gunicorn for production), <strong>LangChain</strong>
+                    (<code>RecursiveCharacterTextSplitter</code> for token-based chunking and
+                    <code>langchain_core</code> chat history/query reformulation), <strong>Google Gemini API</strong>,
+                    <strong>FAISS</strong>, and <strong>Supabase (PostgreSQL + pgvector)</strong>
+                </li>
+                <li>Daily automated BMSIT&amp;M website crawling (<code>APScheduler</code> +
+                    <code>BeautifulSoup4</code>) with SHA-256 content-hash <strong>delta ingestion</strong>
+                    (<code>ingestion_registry.json</code>) so only changed pages are re-chunked and re-embedded
+                </li>
+                <li>Multi-key <code>GEMINI_API_KEYS</code> rotation with quota cooldowns, sliced commits
+                    (<code>partial</code> resume support), strict vector-space isolation, and atomic embed-first index
+                    swaps</li>
+                <li>Citation-backed <code>/chatbot</code> interface, <code>/admin</code> dashboard, and
+                    <code>/health</code> / <code>/api/admin/*</code> monitoring endpoints
+                </li>
+                <li><strong>Ongoing Production Maintenance:</strong> Actively maintained in production, handling Render
+                    cloud hosting, service uptime, and monthly API key billing &amp; quota management</li>
+            </ul>
+
+            <div class="tech-tags">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Flask</span>
+                <span class="tech-tag">LangChain</span>
+                <span class="tech-tag">Gemini API</span>
+                <span class="tech-tag">RAG</span>
+                <span class="tech-tag">FAISS</span>
+                <span class="tech-tag">Supabase</span>
+                <span class="tech-tag">pgvector</span>
+                <span class="tech-tag">APScheduler</span>
+                <span class="tech-tag">BeautifulSoup4</span>
+            </div>
+
+            <div class="card-actions">
+                <a href="https://github.com/KUSHAL826/BMSIT_CHATBOT" target="_blank" rel="noopener noreferrer"
+                    class="btn-secondary">GitHub Repo →</a>
+            </div>
         </div>
 
-        <div class="project-card-header">
-            <h2 class="project-title">BMSIT College AI Chatbot</h2>
-            <p class="project-tagline">LangChain + RAG + Gemini</p>
-        </div>
+            <!-- PROJECT 2: ResearchIQ -->
+            <div class="project-card" id="researchiq">
+                <div class="project-badge-container">
+                    <span class="project-badge">Generative AI</span>
+                    <span class="project-badge">LangGraph</span>
+                    <span class="project-badge">LangChain</span>
+                    <span class="project-badge">RAG</span>
+                    <span class="project-badge">Streamlit</span>
+                </div>
 
-        <div class="short-card-desc">
-            AI-powered college knowledge assistant using website data and uploaded documents with LangChain, RAG, Gemini and vector search.
-        </div>
+                <div class="project-card-header">
+                    <h2 class="project-title">ResearchIQ</h2>
+                    <p class="project-tagline">Streamlit + LangGraph + LangChain + Gemini</p>
+                </div>
 
-        <p>
-            <strong>Description:</strong> Built and deployed an AI-powered college chatbot specifically for BMS Institute of Technology &amp; Management. The chatbot combines information scraped from the BMSIT college website with uploaded institutional documents to create a searchable college knowledge base. It uses Gemini API, LangChain, Retrieval-Augmented Generation (RAG), embeddings and vector search to retrieve relevant information and generate context-aware answers grounded in official college details.
-        </p>
+                <div class="short-card-desc">
+                    Visual-first autonomous research intelligence and 12-stage manuscript development platform built
+                    with Streamlit, LangGraph, LangChain, Google Gemini, FAISS, and Pydantic.
+                </div>
 
-        <p><strong>Key Features:</strong></p>
-        <ul>
-            <li>AI-powered college-specific chatbot &amp; searchable knowledge base</li>
-            <li>Website data scraping for up-to-date college information</li>
-            <li>Upload and process institutional documents for knowledge ingestion</li>
-            <li>Document chunking, embedding generation &amp; semantic retrieval via Supabase vector database</li>
-            <li>Retrieval-Augmented Generation (RAG) pipeline built with LangChain &amp; Gemini API</li>
-            <li>Source and page references for retrieved information when available</li>
-            <li>Designed specifically to answer queries using BMSIT institutional knowledge</li>
-        </ul>
+                <p>
+                    <strong>Description:</strong> Built an interactive, visualization-driven academic research platform
+                    (&ldquo;Show the research, don&apos;t just describe it&rdquo;) combining two workspaces and a
+                    <code>research_os/</code> Intelligence Hub to transform papers into knowledge graphs, PRISMA
+                    literature reviews, verified claims, and publication-ready manuscripts without fabricated metrics.
+                </p>
 
-        <div class="tech-tags">
-            <span class="tech-tag">Python</span>
-            <span class="tech-tag">Gemini API</span>
-            <span class="tech-tag">LangChain</span>
-            <span class="tech-tag">RAG</span>
-            <span class="tech-tag">Embeddings</span>
-            <span class="tech-tag">Semantic Search</span>
-            <span class="tech-tag">Vector Database</span>
-            <span class="tech-tag">Supabase</span>
-            <span class="tech-tag">Web Scraping</span>
-        </div>
+                <p><strong>Key Features:</strong></p>
+                <ul>
+                    <li>Multi-agent orchestration powered by <strong>LangGraph</strong> (<code>StateGraph</code> Master
+                        Orchestrator) and <strong>LangChain</strong> (<code>@tool</code>,
+                        <code>langchain-google-genai</code>, <code>langchain-text-splitters</code>) with
+                        <strong>Pydantic</strong> structured schemas
+                    </li>
+                    <li>10 visual Research Intelligence modules: Multi-PDF Paper Intelligence (<code>PyMuPDF</code>,
+                        <code>pdfplumber</code>), Research Gap Detective, Multi-Paper Comparison, live scholarly search
+                        (OpenAlex, arXiv, Semantic Scholar), PRISMA Sankey reviews, Citation Network Explorer
+                        (<code>NetworkX</code> + <code>PyVis</code>), Trend Radar, passage-level Citation Claim
+                        Verifier, and Consistency Checker
+                    </li>
+                    <li>Guided 12-stage Research Paper Studio (<code>IDEA</code> to <code>FINAL PAPER</code>) with
+                        approval gates, live RAG evidence drawer (<code>FAISS</code>), Mermaid architecture editor, and
+                        IEEE / Springer / ACM exports (<code>python-docx</code>, <code>ReportLab</code>, LaTeX, BibTeX)
+                    </li>
+                    <li>ResearchIQ 2.0 Intelligence Hub (<code>research_os/</code>): Unified Research Knowledge Graph,
+                        contradiction &amp; evidence intelligence, and portable <code>.riq</code> project archives</li>
+                </ul>
 
-        <div class="card-actions">
-            <a href="https://bmsit-chatbot.onrender.com/chatbot" target="_blank" rel="noopener noreferrer" class="btn">Live Demo →</a>
-        </div>
-    </div>
+                <div class="tech-tags">
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">Streamlit</span>
+                    <span class="tech-tag">LangGraph</span>
+                    <span class="tech-tag">LangChain</span>
+                    <span class="tech-tag">Google Gemini</span>
+                    <span class="tech-tag">FAISS</span>
+                    <span class="tech-tag">Pydantic</span>
+                    <span class="tech-tag">PyMuPDF</span>
+                    <span class="tech-tag">Plotly</span>
+                    <span class="tech-tag">NetworkX</span>
+                    <span class="tech-tag">PyVis</span>
+                    <span class="tech-tag">ReportLab</span>
+                </div>
 
-    <!-- PROJECT 2: SmartHire GenAI -->
-    <div class="project-card" id="smarthire-genai">
-        <div class="project-badge-container">
-            <span class="project-badge">Generative AI</span>
-            <span class="project-badge">Career AI</span>
-            <span class="project-badge">RAG</span>
-            <span class="project-badge">LangChain</span>
-        </div>
+                <div class="card-actions">
+                    <a href="https://github.com/KUSHAL826/ResearchIQ" target="_blank" rel="noopener noreferrer"
+                        class="btn-secondary">GitHub Repo →</a>
+                </div>
+            </div>
 
-        <div class="project-card-header">
-            <h2 class="project-title">SmartHire GenAI</h2>
-            <p class="project-tagline">AI Career Portal</p>
-        </div>
+            <!-- PROJECT 3: SmartHire GenAI -->
+            <div class="project-card" id="smarthire-genai">
+                <div class="project-badge-container">
+                    <span class="project-badge">Generative AI</span>
+                    <span class="project-badge">Career AI</span>
+                    <span class="project-badge">RAG</span>
+                    <span class="project-badge">LangChain</span>
+                </div>
 
-        <div class="short-card-desc">
-            Generative AI career platform for resume analysis, semantic job matching, CV improvement and an AI Career Mentor.
-        </div>
+                <div class="project-card-header">
+                    <h2 class="project-title">SmartHire GenAI</h2>
+                    <p class="project-tagline">AI Career Portal</p>
+                </div>
 
-        <p>
-            <strong>Description:</strong> Built a Generative AI career platform that helps students analyze their resumes, discover relevant job opportunities and interact with an AI Career Mentor. Students upload a resume and the system generates a structured candidate profile, performs semantic job matching, provides AI-generated resume improvement suggestions and supports career-related questions through a RAG-based chatbot.
-        </p>
+                <div class="short-card-desc">
+                    Generative AI career platform for resume analysis, semantic job matching, CV improvement and an AI
+                    Career Mentor.
+                </div>
 
-        <p><strong>Key Features:</strong></p>
-        <ul>
-            <li>Resume upload &amp; structured profile extraction using LLM-based structured output &amp; Pydantic schema handling</li>
-            <li>Semantic job matching powered by embedding-based similarity search</li>
-            <li>AI-generated resume improvement suggestions tailored to candidate profiles</li>
-            <li>Interactive AI Career Mentor chatbot with Retrieval-Augmented Generation (RAG)</li>
-            <li>Prompt engineering and LangChain integration powering LLM API workflows</li>
-            <li>Interactive web interface deployed on Streamlit</li>
-        </ul>
+                <p>
+                    <strong>Description:</strong> Built a Generative AI career platform that helps students analyze
+                    their
+                    resumes, discover relevant job opportunities and interact with an AI Career Mentor. Students upload
+                    a
+                    resume and the system generates a structured candidate profile, performs semantic job matching,
+                    provides
+                    AI-generated resume improvement suggestions and supports career-related questions through a
+                    RAG-based
+                    chatbot.
+                </p>
 
-        <div class="tech-tags">
-            <span class="tech-tag">Python</span>
-            <span class="tech-tag">LLM APIs</span>
-            <span class="tech-tag">LangChain</span>
-            <span class="tech-tag">RAG</span>
-            <span class="tech-tag">Embeddings</span>
-            <span class="tech-tag">Semantic Search</span>
-            <span class="tech-tag">Pydantic</span>
-            <span class="tech-tag">Prompt Engineering</span>
-            <span class="tech-tag">Streamlit</span>
-        </div>
+                <p><strong>Key Features:</strong></p>
+                <ul>
+                    <li>Resume upload &amp; structured profile extraction using LLM-based structured output &amp;
+                        Pydantic
+                        schema handling</li>
+                    <li>Semantic job matching powered by embedding-based similarity search</li>
+                    <li>AI-generated resume improvement suggestions tailored to candidate profiles</li>
+                    <li>Interactive AI Career Mentor chatbot with Retrieval-Augmented Generation (RAG)</li>
+                    <li>Prompt engineering and LangChain integration powering LLM API workflows</li>
+                    <li>Interactive web interface deployed on Streamlit</li>
+                </ul>
 
-        <div class="card-actions">
-            <a href="https://smarthire136.streamlit.app/" target="_blank" rel="noopener noreferrer" class="btn">Live Demo →</a>
-        </div>
-    </div>
+                <div class="tech-tags">
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">LLM APIs</span>
+                    <span class="tech-tag">LangChain</span>
+                    <span class="tech-tag">RAG</span>
+                    <span class="tech-tag">Embeddings</span>
+                    <span class="tech-tag">Semantic Search</span>
+                    <span class="tech-tag">Pydantic</span>
+                    <span class="tech-tag">Prompt Engineering</span>
+                    <span class="tech-tag">Streamlit</span>
+                </div>
 
-    <h4 class="section-title" style="margin-top: 50px;">More Engineering &amp; AI Projects</h4>
+                <div class="card-actions">
+                    <a href="https://smarthire136.streamlit.app/" target="_blank" rel="noopener noreferrer"
+                        class="btn">Live
+                        Demo →</a>
+                </div>
+            </div>
 
-    <!-- Project 3: Generative AI Concept Builds -->
-    <div class="project-card">
-        <div class="project-badge-container">
-            <span class="project-badge">Generative AI</span>
-            <span class="project-badge">Applied AI</span>
-        </div>
-        <h2>Generative AI — Applied Concept Builds</h2>
+            <h4 class="section-title" style="margin-top: 50px;">More Engineering &amp; AI Projects</h4>
 
-        <p>
-            <strong>Problem:</strong> Reading about Generative AI does not prove you can build with it. I wanted
-            working code behind every concept instead of notes, so I built each one as a small, self-contained application.
-        </p>
-        <p>
-            <strong>What I Built:</strong> A progression of builds, each implementing one concept end to end: prompt
-            engineering, model access through API keys, text generation, a working chatbot, structured JSON output for
-            machine-readable responses, embeddings and vector representations, cosine-similarity retrieval, and a
-            Retrieval-Augmented Generation (RAG) flow. Later builds use LangChain to orchestrate the steps and Streamlit
-            to make them interactive. All work is version-controlled and published on GitHub.
-        </p>
-        <p>
-            <strong>AI / Engineering:</strong> Prompt design and iteration; consuming LLM APIs with key handling;
-            constraining model output to a strict JSON schema so downstream code can parse it reliably; generating
-            embeddings and comparing them with cosine similarity for semantic retrieval; assembling a retrieval pipeline
-            that grounds responses in supplied context rather than model memory; chaining components with LangChain;
-            building interfaces with Streamlit.
-        </p>
-        <p>
-            <strong>Impact:</strong> Every concept in my GenAI skill set maps to code I have actually written, and the
-            build order shows deliberate progression from basic prompting to retrieval-grounded systems.
-        </p>
+            <!-- Project 3: Generative AI Concept Builds -->
+            <div class="project-card">
+                <div class="project-badge-container">
+                    <span class="project-badge">Generative AI</span>
+                    <span class="project-badge">Applied AI</span>
+                </div>
+                <h2>Generative AI — Applied Concept Builds</h2>
 
-        <div class="status-box">
-            <strong>Tech:</strong> Python, LLM APIs, Prompt Engineering, Structured JSON Output, Embeddings &amp; Vectors,
-            Cosine Similarity, RAG, LangChain, Streamlit, Git &amp; GitHub
-        </div>
-    </div>
+                <p>
+                    <strong>Problem:</strong> Reading about Generative AI does not prove you can build with it. I wanted
+                    working code behind every concept instead of notes, so I built each one as a small, self-contained
+                    application.
+                </p>
+                <p>
+                    <strong>What I Built:</strong> A progression of builds, each implementing one concept end to end:
+                    prompt
+                    engineering, model access through API keys, text generation, a working chatbot, structured JSON
+                    output
+                    for
+                    machine-readable responses, embeddings and vector representations, cosine-similarity retrieval, and
+                    a
+                    Retrieval-Augmented Generation (RAG) flow. Later builds use LangChain to orchestrate the steps and
+                    Streamlit
+                    to make them interactive. All work is version-controlled and published on GitHub.
+                </p>
+                <p>
+                    <strong>AI / Engineering:</strong> Prompt design and iteration; consuming LLM APIs with key
+                    handling;
+                    constraining model output to a strict JSON schema so downstream code can parse it reliably;
+                    generating
+                    embeddings and comparing them with cosine similarity for semantic retrieval; assembling a retrieval
+                    pipeline
+                    that grounds responses in supplied context rather than model memory; chaining components with
+                    LangChain;
+                    building interfaces with Streamlit.
+                </p>
+                <p>
+                    <strong>Impact:</strong> Every concept in my GenAI skill set maps to code I have actually written,
+                    and
+                    the
+                    build order shows deliberate progression from basic prompting to retrieval-grounded systems.
+                </p>
 
-    <!-- Project 4: Smart Farming Platform -->
-    <div class="project-card">
-        <div class="project-badge-container">
-            <span class="project-badge">Machine Learning</span>
-            <span class="project-badge">Full-Stack</span>
-        </div>
-        <h2>Smart Farming Platform — Crop Price Prediction</h2>
+                <div class="status-box">
+                    <strong>Tech:</strong> Python, LLM APIs, Prompt Engineering, Structured JSON Output, Embeddings
+                    &amp;
+                    Vectors,
+                    Cosine Similarity, RAG, LangChain, Streamlit, Git &amp; GitHub
+                </div>
+            </div>
 
-        <p>
-            <strong>Problem:</strong> Farmers frequently choose crops without knowing how market prices will move, which
-            leads to unstable income and losses when supply exceeds demand.
-        </p>
-        <p>
-            <strong>What I Built:</strong> A full-stack web application that uses machine learning models to predict
-            future market prices for various crops. The platform takes in land details, resource availability, historical
-            price trends, and market demand, then processes that data through trained models to surface the most
-            profitable options.
-        </p>
-        <p>
-            <strong>AI / Engineering:</strong> The full lifecycle of an AI application in one project — collecting and
-            preparing input data, engineering the feature set, training and applying prediction models in Python, storing
-            and querying records in MySQL, and serving model output through a web interface where a non-technical user can
-            act on it. The core engineering problem is the same one GenAI products face: turn raw data into a model
-            response a user can trust and use.
-        </p>
-        <p>
-            <strong>Impact:</strong> Converts scattered agricultural data into clear crop recommendations, so planting
-            decisions are driven by price trends instead of guesswork.
-        </p>
+            <!-- Project 4: Smart Farming Platform -->
+            <div class="project-card">
+                <div class="project-badge-container">
+                    <span class="project-badge">Machine Learning</span>
+                    <span class="project-badge">Full-Stack</span>
+                </div>
+                <h2>Smart Farming Platform — Crop Price Prediction</h2>
 
-        <div class="status-box">
-            <strong>Tech:</strong> Python, Machine Learning, Full-Stack Web, MySQL
-        </div>
-    </div>
+                <p>
+                    <strong>Problem:</strong> Farmers frequently choose crops without knowing how market prices will
+                    move,
+                    which
+                    leads to unstable income and losses when supply exceeds demand.
+                </p>
+                <p>
+                    <strong>What I Built:</strong> A full-stack web application that uses machine learning models to
+                    predict
+                    future market prices for various crops. The platform takes in land details, resource availability,
+                    historical
+                    price trends, and market demand, then processes that data through trained models to surface the most
+                    profitable options.
+                </p>
+                <p>
+                    <strong>AI / Engineering:</strong> The full lifecycle of an AI application in one project —
+                    collecting
+                    and
+                    preparing input data, engineering the feature set, training and applying prediction models in
+                    Python,
+                    storing
+                    and querying records in MySQL, and serving model output through a web interface where a
+                    non-technical
+                    user can
+                    act on it. The core engineering problem is the same one GenAI products face: turn raw data into a
+                    model
+                    response a user can trust and use.
+                </p>
+                <p>
+                    <strong>Impact:</strong> Converts scattered agricultural data into clear crop recommendations, so
+                    planting
+                    decisions are driven by price trends instead of guesswork.
+                </p>
 
-    <!-- Project 5: Livestock Dual Node Monitoring System -->
-    <div class="project-card">
-        <div class="project-badge-container">
-            <span class="project-badge">IoT &amp; AI</span>
-            <span class="project-badge">Published Patent</span>
-        </div>
-        <h2>Livestock Dual Node Monitoring System</h2>
+                <div class="status-box">
+                    <strong>Tech:</strong> Python, Machine Learning, Full-Stack Web, MySQL
+                </div>
+            </div>
 
-        <p>
-            <strong>Problem:</strong> Livestock disease is often caught too late, because a farmer cannot continuously
-            observe the health and behaviour of every animal. The result is preventable loss and reduced productivity.
-        </p>
-        <p>
-            <strong>What I Built:</strong> A dual-node IoT monitoring system. The first node is an ear tag with a
-            temperature sensor and microcontroller for vital body parameters. The second is a smart collar built on an
-            ESP32 with an accelerometer for movement, activity, and behavioural patterns. Both nodes stream data
-            continuously to a web platform.
-        </p>
-        <p>
-            <strong>AI / Engineering:</strong> Distributed system design across two sensor nodes and a server; embedded
-            firmware on the ESP32 via Arduino IDE; continuous real-time data transmission and ingestion; analytics on the
-            incoming stream that flag abnormal temperature or inactivity as early warning signals. Designed under a hard
-            constraint — low cost and scalable for rural deployment — which drove the hardware and architecture choices.
-        </p>
-        <p>
-            <strong>Impact:</strong> Turns continuous sensor data into early disease signals a farmer can act on. The
-            work is the basis of a published patent (Application No. 202641092055, Patent Journal No. 32/2026).
-        </p>
+            <!-- Project 5: Livestock Dual Node Monitoring System -->
+            <div class="project-card">
+                <div class="project-badge-container">
+                    <span class="project-badge">IoT &amp; AI</span>
+                    <span class="project-badge">Published Patent</span>
+                </div>
+                <h2>Livestock Dual Node Monitoring System</h2>
 
-        <div class="status-box">
-            <strong>Tech:</strong> IoT, ESP32, Temperature &amp; Accelerometer Sensors, Arduino IDE, Real-Time Web Analytics
-            &nbsp;|&nbsp; <strong>Recognition:</strong> Published Patent App No. 202641092055 (Journal No. 32/2026)
-        </div>
-    </div>
+                <p>
+                    <strong>Problem:</strong> Livestock disease is often caught too late, because a farmer cannot
+                    continuously
+                    observe the health and behaviour of every animal. The result is preventable loss and reduced
+                    productivity.
+                </p>
+                <p>
+                    <strong>What I Built:</strong> A dual-node IoT monitoring system. The first node is an ear tag with
+                    a
+                    temperature sensor and microcontroller for vital body parameters. The second is a smart collar built
+                    on
+                    an
+                    ESP32 with an accelerometer for movement, activity, and behavioural patterns. Both nodes stream data
+                    continuously to a web platform.
+                </p>
+                <p>
+                    <strong>AI / Engineering:</strong> Distributed system design across two sensor nodes and a server;
+                    embedded
+                    firmware on the ESP32 via Arduino IDE; continuous real-time data transmission and ingestion;
+                    analytics
+                    on the
+                    incoming stream that flag abnormal temperature or inactivity as early warning signals. Designed
+                    under a
+                    hard
+                    constraint — low cost and scalable for rural deployment — which drove the hardware and architecture
+                    choices.
+                </p>
+                <p>
+                    <strong>Impact:</strong> Turns continuous sensor data into early disease signals a farmer can act
+                    on.
+                    The
+                    work is the basis of a published patent (Application No. 202641092055, Patent Journal No. 32/2026).
+                </p>
 
-    <!-- Project 6: Smart Irrigation System -->
-    <div class="project-card">
-        <div class="project-badge-container">
-            <span class="project-badge">IoT &amp; Hardware</span>
-        </div>
-        <h2>Smart Irrigation System (IoT + AI)</h2>
+                <div class="status-box">
+                    <strong>Tech:</strong> IoT, ESP32, Temperature &amp; Accelerometer Sensors, Arduino IDE, Real-Time
+                    Web
+                    Analytics
+                    &nbsp;|&nbsp; <strong>Recognition:</strong> Published Patent App No. 202641092055 (Journal No.
+                    32/2026)
+                </div>
+            </div>
 
-        <p>
-            <strong>Problem:</strong> Traditional irrigation runs on fixed schedules rather than actual field conditions,
-            so large amounts of water are wasted.
-        </p>
-        <p>
-            <strong>What I Built:</strong> An automatic irrigation system that integrates IoT hardware with AI-based
-            decision-making. Soil moisture and environmental sensors feed live readings into a controller that decides
-            when to irrigate and how much.
-        </p>
-        <p>
-            <strong>AI / Engineering:</strong> A closed control loop — sensor input, algorithmic decision, physical
-            actuation — running without human intervention. Required real-time data handling, threshold and decision
-            logic over live readings, and integration between the sensing layer and the actuation layer on embedded
-            hardware.
-        </p>
-        <p>
-            <strong>Impact:</strong> Replaces schedule-based watering with data-driven control, reducing water waste and
-            removing manual effort from the irrigation cycle.
-        </p>
+            <!-- Project 6: Smart Irrigation System -->
+            <div class="project-card">
+                <div class="project-badge-container">
+                    <span class="project-badge">IoT &amp; Hardware</span>
+                </div>
+                <h2>Smart Irrigation System (IoT + AI)</h2>
 
-        <div class="status-box">
-            <strong>Tech:</strong> IoT, AI/ML Decision Logic, Soil Moisture &amp; Environmental Sensors, Arduino IDE
-        </div>
-    </div>
+                <p>
+                    <strong>Problem:</strong> Traditional irrigation runs on fixed schedules rather than actual field
+                    conditions,
+                    so large amounts of water are wasted.
+                </p>
+                <p>
+                    <strong>What I Built:</strong> An automatic irrigation system that integrates IoT hardware with
+                    AI-based
+                    decision-making. Soil moisture and environmental sensors feed live readings into a controller that
+                    decides
+                    when to irrigate and how much.
+                </p>
+                <p>
+                    <strong>AI / Engineering:</strong> A closed control loop — sensor input, algorithmic decision,
+                    physical
+                    actuation — running without human intervention. Required real-time data handling, threshold and
+                    decision
+                    logic over live readings, and integration between the sensing layer and the actuation layer on
+                    embedded
+                    hardware.
+                </p>
+                <p>
+                    <strong>Impact:</strong> Replaces schedule-based watering with data-driven control, reducing water
+                    waste
+                    and
+                    removing manual effort from the irrigation cycle.
+                </p>
 
-    <!-- Project 7: Student ERP System -->
-    <div class="project-card">
-        <div class="project-badge-container">
-            <span class="project-badge">Database &amp; Web</span>
-        </div>
-        <h2>Student ERP System</h2>
+                <div class="status-box">
+                    <strong>Tech:</strong> IoT, AI/ML Decision Logic, Soil Moisture &amp; Environmental Sensors, Arduino
+                    IDE
+                </div>
+            </div>
 
-        <p>
-            <strong>Problem:</strong> Managing student information, academic records, and administrative tasks manually is
-            slow, error-prone, and hard to keep consistent across departments.
-        </p>
-        <p>
-            <strong>What I Built:</strong> A Student ERP system that centralises and automates student-related operations,
-            handling records, academic details, and administrative data through a structured relational database with an
-            interface for managing and retrieving information.
-        </p>
-        <p>
-            <strong>AI / Engineering:</strong> Relational schema design and normalisation, query design over MySQL, and
-            full-stack development connecting the data layer to the interface. This is the data foundation any AI feature
-            depends on — clean, well-modelled, queryable records are what retrieval and model inputs are built from.
-        </p>
-        <p>
-            <strong>Impact:</strong> Replaces manual record-keeping with a single source of truth, cutting repeated effort
-            and keeping student data consistent and quickly retrievable.
-        </p>
+            <!-- Project 7: Student ERP System -->
+            <div class="project-card">
+                <div class="project-badge-container">
+                    <span class="project-badge">Database &amp; Web</span>
+                </div>
+                <h2>Student ERP System</h2>
 
-        <div class="status-box">
-            <strong>Tech:</strong> Full-Stack Web, MySQL, DBMS &nbsp;|&nbsp;
-            <strong>Focus:</strong> Data Modelling &amp; Automation
-        </div>
-    </div>
+                <p>
+                    <strong>Problem:</strong> Managing student information, academic records, and administrative tasks
+                    manually is
+                    slow, error-prone, and hard to keep consistent across departments.
+                </p>
+                <p>
+                    <strong>What I Built:</strong> A Student ERP system that centralises and automates student-related
+                    operations,
+                    handling records, academic details, and administrative data through a structured relational database
+                    with an
+                    interface for managing and retrieving information.
+                </p>
+                <p>
+                    <strong>AI / Engineering:</strong> Relational schema design and normalisation, query design over
+                    MySQL,
+                    and
+                    full-stack development connecting the data layer to the interface. This is the data foundation any
+                    AI
+                    feature
+                    depends on — clean, well-modelled, queryable records are what retrieval and model inputs are built
+                    from.
+                </p>
+                <p>
+                    <strong>Impact:</strong> Replaces manual record-keeping with a single source of truth, cutting
+                    repeated
+                    effort
+                    and keeping student data consistent and quickly retrievable.
+                </p>
 
-    <!-- Final Note -->
-    <div class="project-note">
-        <p>
-            A pattern runs through this work: I start from a problem someone actually has, build the smallest system that
-            solves it, and take it far enough to run. That has meant building deployed Generative AI applications (RAG chatbots with Gemini &amp; LangChain, career portals with structured resume parsing), writing firmware and designing sensor nodes for livestock monitoring, training and serving prediction models for crop pricing, closing a control loop for irrigation, and modelling relational data for an ERP. The livestock system reached a published patent (App No. 202641092055, Journal No. 32/2026). I am focused on building real-world GenAI systems — real problem first, working implementation second.
-        </p>
-    </div>
+                <div class="status-box">
+                    <strong>Tech:</strong> Full-Stack Web, MySQL, DBMS &nbsp;|&nbsp;
+                    <strong>Focus:</strong> Data Modelling &amp; Automation
+                </div>
+            </div>
 
-</section>
+            <!-- Final Note -->
+            <div class="project-note">
+                <p>
+                    A pattern runs through this work: I start from a problem someone actually has, build the smallest
+                    system
+                    that
+                    solves it, and take it far enough to run. That has meant building visual-first autonomous research
+                    intelligence platforms (LangGraph, Gemini &amp; FAISS), production RAG chatbots (Flask, Gemini &amp;
+                    Supabase pgvector), career portals with structured resume parsing, writing firmware and designing
+                    sensor
+                    nodes for livestock monitoring, training and serving prediction models for crop pricing, closing a
+                    control loop for irrigation, and modelling relational data for an ERP. The livestock system reached
+                    a
+                    published patent (App No. 202641092055, Journal No. 32/2026). I am focused on building real-world
+                    GenAI
+                    systems — real problem first, working implementation second.
+                </p>
+            </div>
+
+    </section>
 
 </body>
+
 </html>

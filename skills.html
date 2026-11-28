@@ -1,8 +1,14 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <title>Skills</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -12,129 +18,148 @@
 
 <body>
 
-<section class="projects">
+    <section class="projects">
 
-    <h1>Skills</h1>
-    <h4 class="section-title">My Expertise</h4>
+        <h1>Skills</h1>
+        <h4 class="section-title">My Expertise</h4>
 
-    <!-- Generative AI -->
-    <div class="project-card">
-        <h2>Generative AI</h2>
-        <ul>
-            <li><strong>LLMs &amp; APIs:</strong> Gemini API, ClaudeAI, ChatGPT, LLM Integration, Conversational AI, Multi-turn LLM Applications</li>
-            <li><strong>Prompt Engineering:</strong> System Prompting, Few-Shot Prompting, Chain-of-Thought, Role-based Prompting, Structured Prompt Design</li>
-            <li><strong>Structured Output:</strong> Pydantic Schemas, JSON Output, Machine-Readable Responses, Schema-based Output Validation</li>
-        </ul>
-    </div>
+        <!-- Generative AI -->
+        <div class="project-card">
+            <h2>Generative AI</h2>
+            <ul>
+                <li><strong>LLMs &amp; APIs:</strong> Gemini API, ClaudeAI, ChatGPT, LLM Integration, Conversational AI,
+                    Multi-turn LLM Applications</li>
+                <li><strong>Prompt Engineering:</strong> System Prompting, Few-Shot Prompting, Chain-of-Thought,
+                    Role-based Prompting, Structured Prompt Design</li>
+                <li><strong>Structured Output:</strong> Pydantic Schemas, JSON Output, Machine-Readable Responses,
+                    Schema-based Output Validation</li>
+            </ul>
+        </div>
 
-    <!-- RAG & Retrieval -->
-    <div class="project-card">
-        <h2>RAG &amp; Retrieval</h2>
-        <ul>
-            <li><strong>RAG Pipelines:</strong> End-to-End RAG Pipelines, Document Ingestion, Text Extraction, Context-aware Generation</li>
-            <li><strong>Chunking &amp; Preprocessing:</strong> Document Chunking, Chunk Overlap, Metadata Handling</li>
-            <li><strong>Embeddings &amp; Vector Search:</strong> Embedding Generation, Dense Vector Representations, Semantic Search, Cosine Similarity, Top-K Retrieval, Context Retrieval</li>
-            <li><strong>Vector Databases:</strong> Supabase Vector Database, FAISS</li>
-        </ul>
-    </div>
+        <!-- RAG & Retrieval -->
+        <div class="project-card">
+            <h2>RAG &amp; Retrieval</h2>
+            <ul>
+                <li><strong>RAG Pipelines:</strong> End-to-End LangChain RAG Pipelines, Document Ingestion, SHA-256
+                    Content-Hash Delta Ingestion, Text Extraction, Context-aware Generation</li>
+                <li><strong>Chunking &amp; Preprocessing:</strong> Token-based &amp; Document Chunking, Chunk Overlap,
+                    Metadata Handling</li>
+                <li><strong>Embeddings &amp; Vector Search:</strong> Embedding Generation, Dense Vector Representations,
+                    Semantic Search, Cosine Similarity, Top-K Retrieval, Context Retrieval</li>
+                <li><strong>Vector Databases:</strong> Supabase (PostgreSQL + pgvector), FAISS</li>
+            </ul>
+        </div>
 
-    <!-- Conversation & Memory -->
-    <div class="project-card">
-        <h2>Conversation &amp; Memory</h2>
-        <ul>
-            <li><strong>Chat History Management:</strong> Multi-turn Conversation Handling, Session-based Conversation History</li>
-            <li><strong>Context Preservation:</strong> Context Preservation, Conversation State Management, History-aware Responses</li>
-        </ul>
-    </div>
+        <!-- Conversation & Memory -->
+        <div class="project-card">
+            <h2>Conversation &amp; Memory</h2>
+            <ul>
+                <li><strong>Chat History Management:</strong> Multi-turn Conversation Handling, Session-based
+                    Conversation History</li>
+                <li><strong>Context Preservation:</strong> Context Preservation, Conversation State Management,
+                    History-aware Responses</li>
+            </ul>
+        </div>
 
-    <!-- Tool Calling & Function Calling -->
-    <div class="project-card">
-        <h2>Tool Calling &amp; Function Calling</h2>
-        <ul>
-            <li><strong>Core Concepts:</strong> Tool Calling, Function Calling, LLM-to-Tool Interaction</li>
-            <li><strong>Custom Tool Definition:</strong> Custom Tool Creation, Tool Schema Definition, Structured Tool Arguments, Passing Structured Inputs to Tools</li>
-            <li><strong>Execution &amp; Automation:</strong> Tool Selection, Tool Execution, Multi-tool Handling, Tool-based Task Automation</li>
-        </ul>
-    </div>
+        <!-- Tool Calling & Function Calling -->
+        <div class="project-card">
+            <h2>Tool Calling &amp; Function Calling</h2>
+            <ul>
+                <li><strong>Core Concepts:</strong> Tool Calling, Function Calling, LLM-to-Tool Interaction</li>
+                <li><strong>Custom Tool Definition:</strong> Custom Tool Creation, Tool Schema Definition, Structured
+                    Tool Arguments, Passing Structured Inputs to Tools</li>
+                <li><strong>Execution &amp; Automation:</strong> Tool Selection, Tool Execution, Multi-tool Handling,
+                    Tool-based Task Automation</li>
+            </ul>
+        </div>
 
-    <!-- Languages & Frameworks -->
-    <div class="project-card">
-        <h2>Languages &amp; Frameworks</h2>
-        <ul>
-            <li><strong>Programming Languages:</strong> Python, C++, C</li>
-            <li><strong>AI Frameworks:</strong> LangChain (Prompt Templates, LLM Chains, Runnable Pipelines, Message History, Tool Integration, Retrieval Workflows), Streamlit</li>
-            <li><strong>Web Development:</strong> React, HTML &amp; CSS</li>
-        </ul>
-    </div>
+        <!-- Languages & Frameworks -->
+        <div class="project-card">
+            <h2>Languages &amp; Frameworks</h2>
+            <ul>
+                <li><strong>Programming Languages:</strong> Python, C++, C</li>
+                <li><strong>AI Frameworks (Core Strength):</strong> LangChain (Prompt Templates, LCEL &amp; Runnable
+                    Pipelines, LLM Chains, Structured Output, Message History, Tool Integration, Retrieval &amp; RAG
+                    Workflows), LangGraph, Streamlit</li>
+                <li><strong>Web &amp; Backend Development:</strong> Flask, React, HTML &amp; CSS</li>
+                <li><strong>Visualization &amp; Document Tooling:</strong> PyMuPDF, Plotly, NetworkX, PyVis, Mermaid.js,
+                    ReportLab</li>
+            </ul>
+        </div>
 
-    <!-- Databases & Backend Tools -->
-    <div class="project-card">
-        <h2>Backend &amp; Databases</h2>
-        <ul>
-            <li><strong>Databases:</strong> SQL, MySQL (Schema Design, Query Optimization, Normalization), Supabase</li>
-            <li><strong>Vector Databases:</strong> Supabase Vector Database, FAISS</li>
-            <li><strong>Version Control &amp; Developer Tools:</strong> Git &amp; GitHub</li>
-            <li><strong>Hardware &amp; Embedded:</strong> Arduino IDE, ESP32 Microcontrollers</li>
-        </ul>
-    </div>
+        <!-- Databases & Backend Tools -->
+        <div class="project-card">
+            <h2>Backend &amp; Databases</h2>
+            <ul>
+                <li><strong>Backend &amp; Serving:</strong> Flask, REST APIs, Waitress, Gunicorn, Automated Web Crawling
+                </li>
+                <li><strong>Databases:</strong> PostgreSQL (pgvector), SQL, MySQL (Schema Design, Query Optimization,
+                    Normalization), Supabase</li>
+                <li><strong>Vector Databases:</strong> Supabase (PostgreSQL + pgvector), FAISS</li>
+                <li><strong>Version Control &amp; Developer Tools:</strong> Git &amp; GitHub</li>
+                <li><strong>Hardware &amp; Embedded:</strong> Arduino IDE, ESP32 Microcontrollers</li>
+            </ul>
+        </div>
 
-    <!-- Core CS Concepts & Hardware -->
-    <div class="project-card">
-        <h2>Core CS Concepts & Hardware</h2>
-        <ul>
-            <li>Data Structures &amp; Algorithms (DSA)</li>
-            <li>Object-Oriented Programming (OOPs)</li>
-            <li>Operating Systems (OS)</li>
-            <li>Database Management Systems (DBMS) &amp; MySQL</li>
-            <li>Computer Networks (CN)</li>
-            <li>Theory of Computation (TOC)</li>
-            <li>IoT &amp; Hardware Integrations</li>
-        </ul>
-    </div>
+        <!-- Core CS Concepts & Hardware -->
+        <div class="project-card">
+            <h2>Core CS Concepts & Hardware</h2>
+            <ul>
+                <li>Data Structures &amp; Algorithms (DSA)</li>
+                <li>Object-Oriented Programming (OOPs)</li>
+                <li>Operating Systems (OS)</li>
+                <li>Database Management Systems (DBMS) &amp; MySQL</li>
+                <li>Computer Networks (CN)</li>
+                <li>Theory of Computation (TOC)</li>
+                <li>IoT &amp; Hardware Integrations</li>
+            </ul>
+        </div>
 
-    <!-- AI Tools & Automation -->
-    <div class="project-card">
-        <h2>AI Tools & Automation</h2>
-        <ul>
-            <li>AI-assisted Development &amp; Code Assistance (ClaudeAI, Gemini, ChatGPT, Antigravity IDE,Kiro,Cursor,Notebook LLM, Perplexity)</li>
-            <li>AI-powered Research &amp; Analysis</li>
-            <li>Prompt-based Automation</li>
-            <li>Workflow Automation</li>
-            <li>Documentation and Reporting Automation</li>
-        </ul>
-    </div>
+        <!-- AI Tools & Automation -->
+        <div class="project-card">
+            <h2>AI Tools & Automation</h2>
+            <ul>
+                <li>AI-assisted Development &amp; Code Assistance (ClaudeAI, Gemini, ChatGPT, Antigravity
+                    IDE,Kiro,Cursor,Notebook LLM, Perplexity)</li>
+                <li>AI-powered Research &amp; Analysis</li>
+                <li>Prompt-based Automation</li>
+                <li>Workflow Automation</li>
+                <li>Documentation and Reporting Automation</li>
+            </ul>
+        </div>
 
-    <!-- Soft Skills -->
-    <div class="project-card">
-        <h2>Soft Skills</h2>
-        <ul>
-            <li>Problem Solving</li>
-            <li>Team Collaboration</li>
-            <li>Leadership</li>
-            <li>Communication</li>
-        </ul>
-    </div>
+        <!-- Soft Skills -->
+        <div class="project-card">
+            <h2>Soft Skills</h2>
+            <ul>
+                <li>Problem Solving</li>
+                <li>Team Collaboration</li>
+                <li>Leadership</li>
+                <li>Communication</li>
+            </ul>
+        </div>
 
-    <!-- Languages -->
-    <div class="project-card">
-        <h2>Languages Known</h2>
-        <ul>
-            <li>Kannada (Native)</li>
-            <li>English (Professional)</li>
-        </ul>
-    </div>
+        <!-- Languages -->
+        <div class="project-card">
+            <h2>Languages Known</h2>
+            <ul>
+                <li>Kannada (Native)</li>
+                <li>English (Professional)</li>
+            </ul>
+        </div>
 
-    <!-- Communication -->
-    <div class="project-card">
-        <h2>Communication Skills</h2>
-        <ul>
-            <li>Strong professional communication skills</li>
-            <li>Ability to clearly explain technical concepts</li>
-            <li>Confident in discussions and presentations</li>
-        </ul>
-    </div>
+        <!-- Communication -->
+        <div class="project-card">
+            <h2>Communication Skills</h2>
+            <ul>
+                <li>Strong professional communication skills</li>
+                <li>Ability to clearly explain technical concepts</li>
+                <li>Confident in discussions and presentations</li>
+            </ul>
+        </div>
 
-</section>
+    </section>
 
 </body>
+
 </html>
