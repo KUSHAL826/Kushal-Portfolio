@@ -48,46 +48,38 @@
 
             <div class="project-card-header">
                 <h2 class="project-title">BMSIT College AI Chatbot</h2>
-                <p class="project-tagline">Flask + LangChain + RAG + Gemini + Supabase/FAISS</p>
+                <p class="project-tagline">Flask + LangChain + RAG + Gemini + Supabase / FAISS</p>
             </div>
 
             <div class="short-card-desc">
                 Production institutional knowledge assistant for BMSIT&amp;M built with Flask, LangChain, Google Gemini
-                API, FAISS, and Supabase (PostgreSQL + pgvector) with automated delta web crawling.
+                API, FAISS, and Supabase (PostgreSQL + pgvector), featuring automated delta web crawling.
             </div>
 
             <p>
                 <strong>Description:</strong> Built, deployed, and actively maintain a production AI-powered
-                institutional knowledge
-                assistant for BMS Institute of Technology &amp; Management (BMSIT&amp;M) using <strong>Flask</strong>
-                (with Gunicorn for production), <strong>LangChain</strong> (<code>RecursiveCharacterTextSplitter</code>
-                for token-based chunking and <code>langchain_core</code> chat history/query reformulation),
-                <strong>Google Gemini API</strong>, <strong>FAISS</strong>, and <strong>Supabase (PostgreSQL +
-                    pgvector)</strong>. Beyond development, we handle ongoing production maintenance—including Render
-                cloud hosting and monthly API key billing—alongside automated daily crawling, delta ingestion, and
-                atomic
-                index swaps to keep institutional answers grounded and citation-backed.
+                institutional knowledge assistant for BMS Institute of Technology &amp; Management (BMSIT&amp;M) using
+                <strong>Flask</strong>, <strong>LangChain</strong>, <strong>Google Gemini API</strong>,
+                <strong>FAISS</strong>, and <strong>Supabase (PostgreSQL + pgvector)</strong>. Beyond development, our
+                team handles ongoing production maintenance—including Render cloud hosting and monthly API key
+                billing—alongside automated daily crawling, delta ingestion, and atomic index updates to keep
+                institutional answers grounded and citation-backed.
             </p>
 
             <p><strong>Key Features:</strong></p>
             <ul>
-                <li>Built with <strong>Flask</strong> (and Gunicorn for production), <strong>LangChain</strong>
-                    (<code>RecursiveCharacterTextSplitter</code> for token-based chunking and
-                    <code>langchain_core</code> chat history/query reformulation), <strong>Google Gemini API</strong>,
+                <li>End-to-end RAG pipeline built with <strong>Flask</strong>, <strong>LangChain</strong> (token-based
+                    chunking, conversation history, and query reformulation), <strong>Google Gemini API</strong>,
                     <strong>FAISS</strong>, and <strong>Supabase (PostgreSQL + pgvector)</strong>
                 </li>
-                <li>Daily automated BMSIT&amp;M website crawling (<code>APScheduler</code> +
-                    <code>BeautifulSoup4</code>) with SHA-256 content-hash <strong>delta ingestion</strong>
-                    (<code>ingestion_registry.json</code>) so only changed pages are re-chunked and re-embedded
+                <li>Daily automated BMSIT&amp;M website crawling with content-hash <strong>delta ingestion</strong> so
+                    only changed pages are re-chunked and re-embedded
                 </li>
-                <li>Multi-key <code>GEMINI_API_KEYS</code> rotation with quota cooldowns, sliced commits
-                    (<code>partial</code> resume support), strict vector-space isolation, and atomic embed-first index
-                    swaps</li>
-                <li>Citation-backed <code>/chatbot</code> interface, <code>/admin</code> dashboard, and
-                    <code>/health</code> / <code>/api/admin/*</code> monitoring endpoints
-                </li>
+                <li>Multi-key Gemini API rotation with quota cooldowns, resumable incremental commits, strict
+                    vector-space isolation, and atomic index swaps</li>
+                <li>Citation-backed chatbot interface, admin management dashboard, and health monitoring endpoints</li>
                 <li><strong>Ongoing Production Maintenance:</strong> Actively maintained in production, handling Render
-                    cloud hosting, service uptime, and monthly API key billing &amp; quota management</li>
+                    cloud hosting, service uptime, and monthly API key billing &amp; quota controls</li>
             </ul>
 
             <div class="tech-tags">
@@ -99,8 +91,7 @@
                 <span class="tech-tag">FAISS</span>
                 <span class="tech-tag">Supabase</span>
                 <span class="tech-tag">pgvector</span>
-                <span class="tech-tag">APScheduler</span>
-                <span class="tech-tag">BeautifulSoup4</span>
+                <span class="tech-tag">Web Scraping</span>
             </div>
 
             <div class="status-box">
@@ -135,30 +126,27 @@
 
             <p>
                 <strong>Description:</strong> Built an interactive, visualization-driven academic research platform
-                (&ldquo;Show the research, don&apos;t just describe it&rdquo;) combining two workspaces and a
-                <code>research_os/</code> Intelligence Hub to transform papers into knowledge graphs, PRISMA
-                literature reviews, verified claims, and publication-ready manuscripts without fabricated metrics.
+                (&ldquo;Show the research, don&apos;t just describe it&rdquo;) combining visual research intelligence
+                workspaces and a unified knowledge hub to transform papers into knowledge graphs, PRISMA literature
+                reviews, verified claims, and publication-ready manuscripts without fabricated metrics.
             </p>
 
             <p><strong>Key Features:</strong></p>
             <ul>
-                <li>Multi-agent orchestration powered by <strong>LangGraph</strong> (<code>StateGraph</code> Master
-                    Orchestrator) and <strong>LangChain</strong> (<code>@tool</code>,
-                    <code>langchain-google-genai</code>, <code>langchain-text-splitters</code>) with
-                    <strong>Pydantic</strong> structured schemas
+                <li>Multi-agent workflow orchestration powered by <strong>LangGraph</strong> and
+                    <strong>LangChain</strong> with <strong>Pydantic</strong> structured schemas
                 </li>
-                <li>10 visual Research Intelligence modules: Multi-PDF Paper Intelligence (<code>PyMuPDF</code>,
-                    <code>pdfplumber</code>), Research Gap Detective, Multi-Paper Comparison, live scholarly search
-                    (OpenAlex, arXiv, Semantic Scholar), PRISMA Sankey reviews, Citation Network Explorer
-                    (<code>NetworkX</code> + <code>PyVis</code>), Trend Radar, passage-level Citation Claim
-                    Verifier, and Consistency Checker
+                <li>10 visual Research Intelligence modules: Multi-PDF Paper Intelligence, Research Gap Detective,
+                    Multi-Paper Comparison, live scholarly discovery (OpenAlex, arXiv, Semantic Scholar), PRISMA Sankey
+                    reviews, Citation Network Explorer, Trend Radar, passage-level Claim Verifier, and Consistency
+                    Checker
                 </li>
-                <li>Guided 12-stage Research Paper Studio (<code>IDEA</code> to <code>FINAL PAPER</code>) with
-                    approval gates, live RAG evidence drawer (<code>FAISS</code>), Mermaid architecture editor, and
-                    IEEE / Springer / ACM exports (<code>python-docx</code>, <code>ReportLab</code>, LaTeX, BibTeX)
+                <li>Guided 12-stage Research Paper Studio with approval gates, live RAG evidence drawer
+                    (<strong>FAISS</strong>), interactive architecture diagrams, and IEEE / Springer / ACM exports
+                    (DOCX, PDF, LaTeX, BibTeX)
                 </li>
-                <li>ResearchIQ 2.0 Intelligence Hub (<code>research_os/</code>): Unified Research Knowledge Graph,
-                    contradiction &amp; evidence intelligence, and portable <code>.riq</code> project archives</li>
+                <li>Unified Research Knowledge Graph, contradiction &amp; evidence intelligence, and portable project
+                    archive export/import</li>
             </ul>
 
             <div class="tech-tags">
@@ -169,11 +157,8 @@
                 <span class="tech-tag">Google Gemini</span>
                 <span class="tech-tag">FAISS</span>
                 <span class="tech-tag">Pydantic</span>
-                <span class="tech-tag">PyMuPDF</span>
                 <span class="tech-tag">Plotly</span>
                 <span class="tech-tag">NetworkX</span>
-                <span class="tech-tag">PyVis</span>
-                <span class="tech-tag">ReportLab</span>
             </div>
 
             <div class="card-actions">
